@@ -12,7 +12,8 @@
 А также источники по построению историй о данных:
   - [«Storytelling with Data», Cole Nussbaumer Knaflic: неформальный обзор-конспект книги](https://habr.com/ru/company/true_engineering/blog/422093/)
   - [www.storytellingwithdata.com](http://www.storytellingwithdata.com/)
-  - [What is Data Storytelling?](https://www.nugit.co/what-is-data-storytelling/)
+  - [Data Storytelling: Best Practices and Visualization Tips To Create Remarkable Reports](https://ladder.io/blog/data-storytelling)
+  - [The Ultimate Guide: Data Visualization vs. Storytelling with Data](https://blog.presentation-company.com/data-visualization-vs.-data-storytelling-whats-the-difference)
 
 Рекомендуемые инструментальные средства можно посмотреть [здесь](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE).
 
