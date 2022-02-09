@@ -1,7 +1,7 @@
 # Инструментальные средства анализа данных (программное обеспечение)
 
 ## Дистрибутив для локальной установки
-* [Anaconda](https://www.anaconda.com/distribution/)
+* [Anaconda](https://www.anaconda.com/products/individual)
 
 Включает следующие проекты:
 
