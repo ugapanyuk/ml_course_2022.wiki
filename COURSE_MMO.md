@@ -8,7 +8,7 @@
     * [Структура курса.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_intro.pdf) 
     * [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE) 
     * [Средства и способы визуализации данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/VISUAL)
-    * [Наборы данных](https://github.com/ugapanyuk/ml_course_2022/wiki/DSLIST)
+    * [Наборы данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/DSLIST)
     * [Пример разведочного анализа данных.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/notebooks/eda/eda_visualization.ipynb)
 
 ## Лабораторные работы:
