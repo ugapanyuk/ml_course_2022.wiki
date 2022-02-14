@@ -16,7 +16,6 @@
 1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2022/blob/main/tmo/pres/data_libs_lect.pdf)
 
 Введение в библиотеки:
-
     * [Numpy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/numpy_tutorial.ipynb)
     * [SciPy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/scipy_tutorial.ipynb)
     * [Pandas](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
