@@ -13,13 +13,12 @@
 
 1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2022/blob/main/tmo/pres/tmo_ml_ai.pdf)
 
-1. [Библиотеки обработки данных для языка Python.](https://github.com/ugapanyuk/ml_course_2022/blob/main/tmo/pres/data_libs_lect.pdf)
-
-Введение в библиотеки:
-    * [Numpy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/numpy_tutorial.ipynb)
-    * [SciPy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/scipy_tutorial.ipynb)
-    * [Pandas](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
-    * [PandaSQL](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandasql_tutorial.ipynb)
+1. Библиотеки обработки данных для языка Python:
+    * [Презентация.](https://github.com/ugapanyuk/ml_course_2022/blob/main/tmo/pres/data_libs_lect.pdf)
+    * [Введение в библиотеку Numpy.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/numpy_tutorial.ipynb)
+    * [Введение в библиотеку SciPy.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/scipy_tutorial.ipynb)
+    * [Введение в библиотеку Pandas.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
+    * [Введение в библиотеку PandaSQL.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandasql_tutorial.ipynb)
 
 
 
