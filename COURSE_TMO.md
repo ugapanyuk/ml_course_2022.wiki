@@ -17,10 +17,10 @@
 
 Введение в библиотеки:
 
-    - [Numpy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/numpy_tutorial.ipynb)
-    - [SciPy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/scipy_tutorial.ipynb)
-    - [Pandas](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
-    - [PandaSQL](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandasql_tutorial.ipynb)
+    * [Numpy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/numpy_tutorial.ipynb)
+    * [SciPy](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/scipy_tutorial.ipynb)
+    * [Pandas](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
+    * [PandaSQL](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandasql_tutorial.ipynb)
 
 
 
