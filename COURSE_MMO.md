@@ -11,6 +11,8 @@
     * [Наборы данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/DSLIST)
     * [Пример разведочного анализа данных.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/notebooks/eda/eda_visualization.ipynb)
 
+1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_ml_ai.pdf)
+
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__DATA_STORY)
