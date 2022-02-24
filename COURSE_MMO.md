@@ -13,6 +13,20 @@
 
 1. [Искусственный интеллект, анализ данных и машинное обучение.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_ml_ai.pdf)
 
+1. Методы работы с признаками:
+    - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_features.pdf)
+    - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/categorical.ipynb)
+    - [Устранение пропусков в данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/missing.ipynb)
+    - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/normalization.ipynb)
+    - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/scaling.ipynb)
+    - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/outliers.ipynb)
+    - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/selection.ipynb)
+    - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/features_datatypes.ipynb)
+
+1. [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/imbalanced/imbalanced.ipynb)
+
+
+
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__DATA_STORY)
