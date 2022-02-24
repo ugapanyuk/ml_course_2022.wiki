@@ -37,6 +37,12 @@
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__KNN)
 
 
+## НИРС:
+- [Типовое задание на НИРС.](https://github.com/ugapanyuk/ml_course_2022/wiki/TMO_NIRS)
+- [Опорный пример для выполнения НИРС.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ml_project_example/project_classification_regression.ipynb)
+
+
+
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE)
 1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
