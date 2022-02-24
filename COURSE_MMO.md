@@ -25,11 +25,14 @@
 
 1. [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/imbalanced/imbalanced.ipynb)
 
-
-
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__DATA_STORY)
+1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES)
+1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES_2)
+
+## Домашнее задание:
+1. [Условия домашнего задания.](https://github.com/ugapanyuk/ml_course_2022/wiki/DZ_MMO)
 
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE)
