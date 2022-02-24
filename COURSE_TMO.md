@@ -33,6 +33,9 @@
 ## Лабораторные работы:
 
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__EDA_VISUALIZATION)
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__MISSING)
+1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__KNN)
+
 
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE)
