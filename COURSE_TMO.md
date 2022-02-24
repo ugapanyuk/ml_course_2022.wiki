@@ -20,6 +20,14 @@
     * [Введение в библиотеку Pandas.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandas_tutorial.ipynb)
     * [Введение в библиотеку PandaSQL.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/pandas/pandasql_tutorial.ipynb)
 
+1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/missing/handling_missing_norm.ipynb)
+
+1. [Метод k-ближайших соседей.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/knn/knn.ipynb)
+
+1. [Оценка качества моделей машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/metrics/metrics.ipynb)
+
+1. [Подбор гиперпараметров модели и кросс-валидация.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/crossval/crossval.ipynb)
+
 
 
 ## Лабораторные работы:
