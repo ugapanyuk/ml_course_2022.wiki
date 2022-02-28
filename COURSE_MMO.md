@@ -17,8 +17,10 @@
     - [Методы работы с признаками, презентация.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_features.pdf)
     - [Устранение пропусков в данных.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/missing.ipynb)
     - [Кодирование категориальных признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/categorical.ipynb)
+1. Лекция 4:
     - [Нормализация числовых признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/normalization.ipynb)
     - [Обработка выбросов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/outliers.ipynb)
+1. Лекция 5:
     - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/scaling.ipynb)
     - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/selection.ipynb)
     - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/features_datatypes.ipynb)
