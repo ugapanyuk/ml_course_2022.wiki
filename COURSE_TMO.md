@@ -2,6 +2,8 @@
 
 ## Лекции:
 
+#### Видеотрансляции лекций планируется публиковать на youtube - https://youtube.com/playlist?list=PL9vFTJYocFHomDo2q7Cdl6KfsheYJQUdh
+
 ### Конспекты лекций:
 
 1. Вводная лекция:
