@@ -28,7 +28,7 @@
 1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html#sklearn.datasets.load_iris
 1. https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html#sklearn.datasets.load_wine
 1. https://www.kaggle.com/carlolepelaars/toy-dataset
-1. https://www.kaggle.com/ronitf/heart-disease-uci
+1. https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict.csv)
 1. https://www.kaggle.com/mohansacharya/graduate-admissions (файл Admission_Predict_Ver1.1.csv)
 1. https://www.kaggle.com/lava18/google-play-store-apps
