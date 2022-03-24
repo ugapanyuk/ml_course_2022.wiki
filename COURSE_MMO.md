@@ -26,9 +26,10 @@
     - [Масштабирование признаков.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/scaling.ipynb)
     - [Особенности формирования признаков для данных различных типов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/features_datatypes.ipynb)
 
-1. [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/selection.ipynb)
-
-1. [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/imbalanced/imbalanced.ipynb)
+1. Лекции 6-7:
+    - [Отбор признаков (Feature selection).](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/features/selection.ipynb)
+    - [Работа с дисбалансированными выборками.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/imbalanced/imbalanced.ipynb)
+    - [Оптимизация гиперпараметров и автоматическое машинное обучение.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_automl.pdf)
 
 ## Лабораторные работы:
 
