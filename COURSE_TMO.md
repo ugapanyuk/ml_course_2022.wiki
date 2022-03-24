@@ -30,6 +30,11 @@
 
 1. [Подбор гиперпараметров модели и кросс-валидация.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/crossval/crossval.ipynb)
 
+1. [Градиентный спуск и линейные модели машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/linear/linear.ipynb)
+
+1. [Метод опорных векторов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/svm/svm.ipynb)
+
+1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/trees/trees.ipynb)
 
 
 ## Лабораторные работы:
@@ -37,7 +42,10 @@
 1. [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__EDA_VISUALIZATION)
 1. [Обработка пропусков в данных, кодирование категориальных признаков, масштабирование данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__MISSING)
 1. [Подготовка обучающей и тестовой выборки, кросс-валидация и подбор гиперпараметров на примере метода ближайших соседей.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO__KNN)
+1. [Линейные модели, SVM и деревья решений.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_TMO_TREES)
 
+## Рубежные контроли:
+1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2022/wiki/TMO_RK_1)
 
 ## НИРС:
 - [Типовое задание на НИРС.](https://github.com/ugapanyuk/ml_course_2022/wiki/TMO_NIRS)
