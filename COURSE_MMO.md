@@ -40,6 +40,9 @@
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/ml_course_2022/wiki/DZ_MMO)
 
+## Рубежные контроли:
+1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2022/wiki/MMO_RK_1)
+
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE)
 1. [Карта методов scikit-learn.](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
