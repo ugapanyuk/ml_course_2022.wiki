@@ -39,7 +39,7 @@ _(Так как лекции записывались в аудитории, в�
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__DATA_STORY)
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES_2)
-1. [Создание рекомендательной модели.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__RECOM)
+1. [Создание рекомендательной модели.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__RECOM)
 
 
 ## Домашнее задание:
