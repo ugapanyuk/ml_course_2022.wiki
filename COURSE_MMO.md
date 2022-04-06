@@ -34,6 +34,9 @@ _(Так как лекции записывались в аудитории, в�
 
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/recom/recom.ipynb)
 
+1. [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/text_intro/mmo_text_intro.pdf)
+
+
 ## Лабораторные работы:
 
 1. [Создание "истории о данных".](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__DATA_STORY)
