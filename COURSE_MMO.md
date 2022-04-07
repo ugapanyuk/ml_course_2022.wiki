@@ -35,9 +35,9 @@ _(Так как лекции записывались в аудитории, в�
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/recom/recom.ipynb)
 
 1. [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/web_libs_lect.pdf)
-    - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example)
-    - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
-    - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)
+    - [(?) Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example)
+    - [(?) Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
+    - [(?) Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)
 
 1. [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/text_intro/mmo_text_intro.pdf)
 
