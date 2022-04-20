@@ -41,6 +41,12 @@ _(Так как лекции записывались в аудитории, в�
 
 1. [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/text_intro/mmo_text_intro.pdf)
 
+1. [Методы предобработки и векторизации текстов.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_text_pre_vect.pdf)
+    - [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/preprocess.ipynb)
+    - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/bag_of_words.ipynb)
+    - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
+
+
 
 ## Лабораторные работы:
 
@@ -48,13 +54,14 @@ _(Так как лекции записывались в аудитории, в�
 1. [Обработка признаков, часть 1.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES)
 1. [Обработка признаков, часть 2.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__FEATURES_2)
 1. [Создание рекомендательной модели.](https://github.com/ugapanyuk/ml_course_2022/wiki/LAB_MMO__RECOM)
-
+1. [Предобработка и классификация текста.](https://github.com/ugapanyuk/ml_course_2021/wiki/LAB_MMO__TEXT_PRE_CLAS)
 
 ## Домашнее задание:
 1. [Условия домашнего задания.](https://github.com/ugapanyuk/ml_course_2022/wiki/DZ_MMO)
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2022/wiki/MMO_RK_1)
+1. [Задания для РК №2.](https://github.com/ugapanyuk/ml_course_2022/wiki/MMO_RK_2)
 
 ## Полезные ссылки:
 1. [Инструментальные средства анализа данных.](https://github.com/ugapanyuk/ml_course_2022/wiki/IDE)
