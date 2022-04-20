@@ -14,10 +14,10 @@
 
 | Группа | Классификатор №1 | Классификатор №2 |
 | --- | --- | --- |
-| ИУ5-21М, ИУ5И-21М | LogisticRegression | Multinomial Naive Bayes (MNB) |
-| ИУ5-22М, ИУ5И-22М | RandomForestClassifier | Complement Naive Bayes (CNB) |
-| ИУ5-23М, ИУ5И-23М | LinearSVC | Multinomial Naive Bayes (MNB) |
-| ИУ5-24М, ИУ5И-24М | KNeighborsClassifier | Complement Naive Bayes (CNB) |
+| ИУ5-21М, ИУ5И-21М | [LogisticRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html) | [Multinomial Naive Bayes - MNB](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.MultinomialNB.html) |
+| ИУ5-22М, ИУ5И-22М | [RandomForestClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) | [Complement Naive Bayes - CNB](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.ComplementNB.html) |
+| ИУ5-23М, ИУ5И-23М | [LinearSVC](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html) | [Multinomial Naive Bayes - MNB](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.MultinomialNB.html) |
+| ИУ5-24М, ИУ5И-24М | [KNeighborsClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) | [Complement Naive Bayes - CNB](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.ComplementNB.html) |
 
 Для каждого метода необходимо оценить качество классификации. Сделайте вывод о том, какой вариант векторизации признаков в паре с каким классификатором показал лучшее качество.
 
