@@ -38,6 +38,9 @@ _(Так как лекции записывались в аудитории, в�
 
 1. [Деревья решений.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/trees/trees.ipynb)
 
+1. Ансамбли моделей машинного обучения. 
+    - [Бэггинг и случайный лес](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/bagging_forest.ipynb)
+    - [Бустинг](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/boosting.ipynb)
 
 ## Лабораторные работы:
 
