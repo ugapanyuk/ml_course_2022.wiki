@@ -53,6 +53,8 @@ _(Так как лекции записывались в аудитории, в�
 
 ## Рубежные контроли:
 1. [Задания для РК №1.](https://github.com/ugapanyuk/ml_course_2022/wiki/TMO_RK_1)
+1. [Задания для РК №2.](https://github.com/ugapanyuk/ml_course_2022/wiki/TMO_RK_2)
+
 
 ## НИРС:
 - [Типовое задание на НИРС.](https://github.com/ugapanyuk/ml_course_2022/wiki/TMO_NIRS)
