@@ -41,6 +41,10 @@ _(Так как лекции записывались в аудитории, в�
 1. Ансамбли моделей машинного обучения. 
     - [Бэггинг и случайный лес.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/bagging_forest.ipynb)
     - [Бустинг.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/boosting.ipynb)
+    - [Cтекинг](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/stacking.ipynb)
+    - [Введение в нейронные сети](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/neural_networks.ipynb)
+    - [Метод группового учета аргументов (МГУА)](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/gmdh.ipynb)
+
 
 ## Лабораторные работы:
 
