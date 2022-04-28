@@ -41,7 +41,7 @@ _(Так как лекции записывались в аудитории, в�
 
 1. [Введение в обработку текстов и графов знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/text_intro/mmo_text_intro.pdf)
 
-1. [Методы предобработки и векторизации текстов.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_text_pre_vect.pdf)
+1. [Методы предобработки и векторизации текстов. Языковые модели.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_text_pre_vect.pdf)
     - [Примеры предобработки текста.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/preprocess.ipynb)
     - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/bag_of_words.ipynb)
     - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
