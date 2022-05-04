@@ -10,12 +10,12 @@
 
 ## Семинары:
 1. [Введение в гибридные интеллектуальные информационные системы (ГИИС)](https://github.com/ugapanyuk/ml_course_2022/blob/main/mad/pdf/mad_sem_1.pdf)
-1. Занятие 4. [Векторизованное представление текстов. Часть 1](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/mad/notebooks/text/text.ipynb)
-1. Занятие 5. [Векторизованное представление текстов. Часть 2](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/mad/notebooks/text/text_2.ipynb)
+1. [Векторизованное представление текстов. Часть 1](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/mad/notebooks/text/text.ipynb)
+1. [Векторизованное представление текстов. Часть 2](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/mad/notebooks/text/text_2.ipynb)
 1. [Практические примеры использования метаграфового подхода](https://github.com/ugapanyuk/ml_course_2022/blob/main/mad/pdf/mad_sem_4.pdf)
 
 ## Материалы:
-1. [Учебно-методическое пособие "ГИБРИДНЫЕ ИНТЕЛЛЕКТУАЛЬНЫЕ ИНФОРМАЦИОННЫЕ СИСТЕМЫ НА ОСНОВЕ МЕТАГРАФОВОГО ПОДХОДА"](https://github.com/ugapanyuk/ml_course_2022/blob/main/mad/books/HIIS_textbook_2018.pdf)
+- [Учебно-методическое пособие "ГИБРИДНЫЕ ИНТЕЛЛЕКТУАЛЬНЫЕ ИНФОРМАЦИОННЫЕ СИСТЕМЫ НА ОСНОВЕ МЕТАГРАФОВОГО ПОДХОДА"](https://github.com/ugapanyuk/ml_course_2022/blob/main/mad/books/HIIS_textbook_2018.pdf)
 
 
 ## Рубежный контроль:
