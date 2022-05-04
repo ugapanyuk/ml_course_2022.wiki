@@ -16,6 +16,7 @@
 
 ## Материалы:
 - [Учебно-методическое пособие "ГИБРИДНЫЕ ИНТЕЛЛЕКТУАЛЬНЫЕ ИНФОРМАЦИОННЫЕ СИСТЕМЫ НА ОСНОВЕ МЕТАГРАФОВОГО ПОДХОДА"](https://github.com/ugapanyuk/ml_course_2022/blob/main/mad/books/HIIS_textbook_2018.pdf)
+- [Другие материалы](https://github.com/ugapanyuk/ml_course_2022/tree/main/mad/books)
 
 
 ## Рубежный контроль:
