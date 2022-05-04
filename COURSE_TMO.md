@@ -46,11 +46,11 @@ _(Так как лекции записывались в аудитории, в�
     - [Метод группового учета аргументов (МГУА).](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/gmdh.ipynb)
 
 1. Создание веб-приложений для демонстрации моделей машинного обучения. AutoML.
-  - [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/web_libs_lect.pdf)
-    - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example_22)
-    - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
-    - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)  
-  - [AutoML](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/automl.ipynb)
+    - [Создание веб-приложений для демонстрации моделей машинного обучения.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/web_libs_lect.pdf)
+        - [Пример для фреймворка streamlit](https://github.com/ugapanyuk/ml_streamlit_example_22)
+        - [Пример для фреймворка gradio](https://github.com/ugapanyuk/ml_gradio_example)
+        - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)  
+    - [AutoML](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/automl.ipynb)
 
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/recom/recom_tmo.ipynb)
 
