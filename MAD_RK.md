@@ -4,7 +4,7 @@
 
 Необходимо решить задачу классификации текстов на основе любого выбранного Вами датасета (кроме примера, который рассматривался на семинаре). Классификация может быть бинарной или многоклассовой. Целевой признак из выбранного Вами датасета может иметь любой физический смысл, примером является задача анализа тональности текста. 
 
-Необходимо сформировать два варианта векторизации признаков - на основе CountVectorizer и на основе TfidfVectorizer.
+Необходимо сформировать два варианта векторизации признаков - на основе [CountVectorizer](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html) и на основе [TfidfVectorizer.](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
 
 В качестве классификаторов необходимо использовать три произвольных классификатора, например:
 - [KNeighborsClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
