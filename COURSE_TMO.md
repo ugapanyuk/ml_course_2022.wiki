@@ -52,9 +52,11 @@ _(Так как лекции записывались в аудитории, в�
         - [Пример для фреймворка dash](https://github.com/ugapanyuk/ml_dash_example)  
     - [AutoML](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/ensembles/automl.ipynb)
 
+1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/timeseries/timeseries.ipynb)
+
+1. Обучение без учителя.](https://github.com/ugapanyuk/ml_course_2022/blob/main/tmo/pres/tmo_ml_ai.pdf) Методы [кластеризации](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/cluster/cluster.ipynb) и [снижения размерности.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/dims/dims.ipynb)
+
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/recom/recom_tmo.ipynb)
-
-
 
 ## Лабораторные работы:
 
