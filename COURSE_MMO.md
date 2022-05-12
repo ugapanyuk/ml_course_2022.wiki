@@ -46,6 +46,7 @@ _(Так как лекции записывались в аудитории, в�
     - [Примеры работы с моделью "мешка слов".](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/bag_of_words.ipynb)
     - [Примеры работы с векторными представлениями слов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/text/embeddings.ipynb)
 
+1. [Обработка графов знаний с использованием методов машинного обучения](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_kg.pdf)
 
 
 ## Лабораторные работы:
