@@ -56,7 +56,7 @@ _(Так как лекции записывались в аудитории, в�
 
 1. [Введение в рекомендательные системы с использованием методов машинного обучения.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/recom/recom_tmo.ipynb)
 
-1. Введение в анализ и прогнозирование временных рядов.
+1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/timeseries/timeseries.ipynb)
 
 
 ## Лабораторные работы:
