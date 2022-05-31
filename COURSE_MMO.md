@@ -48,6 +48,10 @@ _(Так как лекции записывались в аудитории, в�
 
 1. [Обработка графов знаний с использованием методов машинного обучения.](https://github.com/ugapanyuk/ml_course_2022/blob/main/mmo/pres/mmo_kg.pdf)
 
+1. [Генерация текста на основе знаний.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/nlp_generation_lect.pdf)
+
+1. [Гибридные интеллектуальные информационные системы на основе метаграфового подхода.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/hiis_metagraph_lect.pdf)
+
 
 ## Лабораторные работы:
 
