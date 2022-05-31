@@ -58,6 +58,10 @@ _(Так как лекции записывались в аудитории, в�
 
 1. [Введение в анализ и прогнозирование временных рядов.](https://nbviewer.jupyter.org/github/ugapanyuk/ml_course_2022/blob/main/common/notebooks/timeseries/timeseries.ipynb)
 
+1. [Гибридные интеллектуальные информационные системы на основе метаграфового подхода.](https://github.com/ugapanyuk/ml_course_2022/blob/main/common/pres/hiis_metagraph_lect.pdf)
+    - [Библиотека визуализации метаграфов](https://kirbmstu.github.io/metagraph-viewer-demo/)
+    - [Библиотека A-Frame](https://aframe.io/)
+
 
 ## Лабораторные работы:
 
