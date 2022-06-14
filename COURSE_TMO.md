@@ -1,5 +1,7 @@
 # Репозиторий курса "Технологии машинного обучения", бакалавриат, 6 семестр.
 
+## [Вопросы для подготовки к экзамену](https://github.com/ugapanyuk/ml_course_2022/wiki/EXAM_TMO_QUESTIONS_2022)
+
 ## Лекции:
 
 #### Видеотрансляции лекций планируется публиковать на youtube - https://youtube.com/playlist?list=PL9vFTJYocFHomDo2q7Cdl6KfsheYJQUdh
